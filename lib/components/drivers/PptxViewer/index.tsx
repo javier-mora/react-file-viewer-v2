@@ -38,7 +38,7 @@ export const PptxViewer = (props: IPptxViewerProps) => {
                 if (!isMounted) return;
                 setSlides(s);
                 setIdx(0);
-            } catch (e) {
+            } catch {
                 if (isMounted) setSlides([]);
             } finally {
                 if (isMounted) setIsLoading(false);
